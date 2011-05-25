@@ -98,7 +98,10 @@ Come for the software, stay for the community</li>
 <ul>
 	<li>★ <a href="http://jquery.com" target="_blank"><strong>jQuery</strong></a> is a fast and concise JavaScript Library that simplifies HTML   document traversing, event handling, animating, and Ajax interactions  for rapid web development. <a href="https://github.com/jquery/jquery" target="_blank">Sources</a>, <a href="http://api.jquery.com" target="_blank">API</a>, <a href="http://api.jquery.com/browser/" target="_blank">API Browser</a>, <a href="http://interface.eyecon.ro/docs/animate" target="_blank">Fancy Doc</a>.</li>
 	<li>★ The official <a href="http://jqueryui.com" target="_blank"><strong>jQuery User Interface (UI) library</strong></a> (Demos and Doc). <a href="https://github.com/jquery/jquery-ui " target="_blank">Sources</a>, <a href="http://jqueryui.com/themeroller/" target="_blank">Themes Roller</a>, <a href="http://jqueryui.com/download" target="_blank">Download</a>.</li>
-        <li><a href="http://mootools.net/" target="_blank">Mootools</a>, a super lightweight web2.0 JavaScript framework</li>
+	<li><a href="http://developer.yahoo.com/yui/2/" target="_blank"><strong>YUI 2</strong></a> — Yahoo! User Interface Library</li>
+        <li><a href="http://mootools.net/" target="_blank"><strong>Mootools</strong></a>, a super lightweight web2.0 JavaScript framework</li>
+        <li><a href="http://www.prototypejs.org/" target="_blank"><strong>Prototype</strong></a> provides class-style Object Oriented and AJAX</li>
+        <li><a href="http://dojotoolkit.org/" target="_blank"><strong>Dojo</strong></a> unbeatable JavaScript Tools - The Dojo Toolkit</li>
 	<li>★ <a href="http://dev.sencha.com/deploy/ext-4.0.0/docs/" target="_blank"><strong>EXT4</strong></a>, the industry's most advanced JavaScript framework for building the next generation of cross-platform web apps.</li>
 	<li><a href="http://phpjs.org/functions/index" target="_blank"><strong>PHP.js</strong></a>, PHP functions implemented client-side in JavaScript</li>
 </ul>
