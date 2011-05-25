@@ -204,6 +204,7 @@ The aim of the project is to create a lightweight 3D engine with a very low leve
 	<li>jQuery <a href="https://github.com/codler/jQuery-Css3-Finalize/" target="_blank"><strong>CSS3 Finalise</strong></a> : Tired of adding prefix for each browser when it comes to the new CSS3 attributes ?</li>
 	<li>★ <a href="http://amplifyjs.com" target="_blank"><strong>Amplify.js</strong></a> : Store, request and pub/sub. Amplify API  goal is to simplify all  forms of data handling by providing a unified API for various data  sources. Amplify's store component handles persistent client-side  storage, using standards like localStorage and sessionStorage, but  falling back on non-standard implementations for older browsers. <a href="https://github.com/appendto/amplify" target="_blank">Sources</a>.</li>
 	<li><a href="https://github.com/balupton/history.js" target="_blank"><strong>History.js</strong></a> gracefully supports the HTML5 History/State APIs</li>
+	<li><a href="http://socket.io/" target="_blank"><strong>Socket.IO</strong></a> aims to make realtime apps possible in every browser and mobile device</li>
 </ul>
 &nbsp;
 <h3>JAVASCRIPT TOOLS</h3>
