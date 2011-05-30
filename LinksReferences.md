@@ -1,6 +1,6 @@
-Here a <strong>collection of online Web development resources</strong> and directory, oriented for the HTML5 and all related open standards
+Here a <strong>collection of online Web development resources</strong> and directory for JavaScripters
 
-Feel free to add your best links too.
+Your welcome to add your best links too.
 
 
 <h3>LEARNING HTML 5, CODING AND DESIGN</h3>
@@ -25,24 +25,6 @@ Feel free to add your best links too.
 <ul>
 	<li>★ <a href="http://nodejs.org" target="_blank"><strong>Node.js</strong></a> is a server-side JavaScript environment that uses an   asynchronous event-driven model. This allows Node.js to get excellent   performance based on the architectures of many Internet applications. <a href="https://github.com/joyent/node/" target="_blank">Sources</a> and <a href="http://jsapp.us" target="_blank">live demo</a>.</li>
 	<li><a href="http://www.phantomjs.org" target="_blank"><strong>PhantomJS</strong></a> is a server-side headless WebKit with JavaScript API.             It has fast and native support for various web standards :              DOM handling, CSS selector, JSON, Canvas, and SVG</li>
-	<li><strong><a href="http://www.lighttpd.net/" target="_blank">Lighttpd</a></strong> is a lightweight open-source web server. News, documentation, benchmarks, bugs, and download. Lighttpd powers several popular Web 2.0 sites like YouTube, wikipedia and meebo.</li>
-	<li>The <strong><a href="http://httpd.apache.org/" target="_blank">Apache HTTP Server</a></strong> Project is an effort to develop and maintain an open-source HTTP server for modern operating systems</li>
-	<li>★ <strong><a href="http://nodejs.org/" target="_blank"> </a><a href="http://www.php.net/" target="_blank">PHP</a></strong> :  Hypertext Preprocessor. Server-side HTML embedded scripting language. It provides web developers with a full suite of tools for building dynamic websites</li>
-	<li>And... <strong><a href="http://www.ruby-lang.org/fr/" target="_blank">Ruby</a></strong>,         <strong><a href="http://www.python.org/" target="_blank">Python</a></strong>,         <strong><a href="http://www.erlang.org" target="_blank">Erlang</a></strong>,         <strong><a href="http://www.perl.org" target="_blank">Perl</a></strong>,         <strong><a href="http://www.java.com/fr/" target="_blank">Java</a></strong>,         <strong><a href="http://www.microsoft.com/net/" target="_blank">.NET</a></strong>,         <strong><a href="http://www.android.com/" target="_blank">Android</a></strong>,         <strong><a href="http://cpp.developpez.com/" target="_blank">C++</a></strong>,         <strong><a href="http://golang.org/" target="_blank">Go</a></strong>,<a href="https://github.com/pmcelhaney/Mustache.cfc"></a><strong><a href="http://fantom.org/" target="_blank"> Fantom</a></strong>,         <strong><a href="http://jashkenas.github.com/coffee-script/" target="_blank">CoffeeScript</a></strong>,         <strong><a href="http://www.digitalmars.com/" target="_blank">D</a></strong>, ...</li>
-</ul>
-&nbsp;
-<h3>PHP FRAMEWORKS AND TOOLS</h3>
-<img class="alignnone size-full wp-image-6153" title="drupal" src="http://www.b2bweb.fr/wp-content/uploads/drupal.png" alt="" width="600" height="238" />
-<ul>
-	<li>★ <a href="http://wordpress.org/download/" target="_blank"><strong>WordPress</strong></a> is web software you can use to create a beautiful website or blog</li>
-	<li><a href="http://drupal.org" target="_blank"><strong>Drupal</strong></a> is an open source content management platform (CMS).
-Come for the software, stay for the community</li>
-	<li><a href="http://www.centurion-project.org" target="_blank"><strong>Centurion</strong></a> is a new open-source CMS delivered as a flexible PHP5 Content Management Framework. We simplify the use of Zend Framework, which is ZF extended. Our components are generic, simple, clear and reusable.</li>
-	<li><strong><a href="http://www.phpbb.com/" target="_blank">phpBB</a></strong> is a free flat-forum bulletin board software solution</li>
-	<li><strong>★ <a href="http://simplepie.org" target="_blank">SimplePie</a></strong> : Super-fast, easy-to-use, RSS and Atom feed parsing in PHP</li>
-	<li><strong>★ <a href="http://phpthumb.gxdlabs.com" target="_blank">PHPthumb</a></strong>, PHP image manipulation library</li>
-	<li><strong>★ <a href="http://phpmailer.worxware.com" target="_blank">PHPMailer</a></strong> is a fully featured email transfer class for PHP</li>
-	<li>A simple, open, server-to-server web-hook-based pubsub   (publish/subscribe) protocol as an extension to Atom and RSS. Parties   (servers) speaking the <a href="http://code.google.com/p/pubsubhubbub/" target="_blank"><strong>PubSubHubbub</strong></a> protocol can get near-instant notifications</li>
 </ul>
 &nbsp;
 <h3>DATABASE MANAGEMENT</h3>
@@ -50,11 +32,8 @@ Come for the software, stay for the community</li>
 <ul>
 	<li>★ <a href="http://couchdb.apache.org" target="_blank"><strong>Apache CouchDB</strong></a> provides a RESTful JSON API than can be accessed from   any environment that allows HTTP requests and allow document-oriented   database that can be queried and indexed in a  MapReduce fashion using   JavaScript. CouchDB also offers incremental  replication with   bi-directional conflict detection and resolution. <a href="https://github.com/apache/couchdb" target="_blank">Sources</a>.</li>
 	<li><a href="http://code.google.com/p/monoql/" target="_blank"><strong>MonoQL</strong></a> is an AJAX web application to manage MySQL databases. MonoQL   will  provide all major features of phpMyAdmin for MySQL, including   database  &amp; table design, data browsing &amp; editing, advanced   querying &amp;  more</li>
-	<li><strong> </strong><a href="http://mariadb.org/"><strong>MariaDB</strong></a> is a community-developed branch of the <a title="MySQL" href="http://www.mysql.com/" target="_blank">MySQL</a> database, under GPL status<a title="GNU General Public License" href="http://en.wikipedia.org/wiki/GNU_General_Public_License"></a>, as opposed to any uncertainty of MySQL license status under its current ownership by Oracle.</li>
-	<li>★ <a href="http://www.sqlite.org" target="_blank"><strong>SQLite</strong></a> is a software library that implements a self-contained,  serverless, zero-configuration, transactional SQL database engine.</li>
-	<li><a href="http://ondras.zarovi.cz/sql/demo/" target="_blank"><strong>SQL online designer</strong></a> editor</li>
 </ul>
-&nbsp;
+<p>&nbsp;</p>
 <h3>API AND ONLINE DATA</h3>
 <img class="alignnone size-full wp-image-6155" title="yql" src="http://www.b2bweb.fr/wp-content/uploads/yql.png" alt="" width="600" height="238" />
 <ul>
@@ -75,12 +54,6 @@ Come for the software, stay for the community</li>
 	<li><a href="http://braincast.nl/samples/jsoneditor/" target="_blank"><strong>JSONeditor</strong></a>, easy editing of json strings</li>
 	<li>★ <a href="http://tinymce.moxiecode.com/wiki.php/TinyMCE" target="_blank"><strong>TinyMCE</strong></a> is a powerful WYSIWYG editor control for web browsers such as  MSIE or Mozilla that enables the user to edit HTML content in a more  user friendly way</li>
 	<li><a href="http://www.sencha.com/products/designer/" target="_blank"><strong>Ext Designer</strong></a> is a desktop application that helps you create interfaces  faster than ever in an easy-to-use, drag-and-drop environment.</li>
-	<li>★ Wireframes / UI Design  From static wireframes to rapid prototypes, web developers can do it all with <a href="http://www.lucidchart.com" target="_blank"><strong>LucidChart</strong></a>. Collaborate with your client and design team in real-time to cut down on iterations.</li>
-	<li><a href="http://balsamiq.com/products/mockups" target="_blank"><strong>Balsamiq Mockups</strong></a>, online sketch helping you in your design</li>
-	<li><a href="http://colorschemedesigner.com" target="_blank"><strong>Color Scheme Designer</strong></a> 3</li>
-	<li>★ <a href="http://pixlr.com/editor/" target="_blank"><strong>Pixlr</strong></a>, Photoshop like image editing direct in your browser<a href="http://www.aviary.com" target="_blank"><strong> </strong></a></li>
-	<li><a href="http://www.aviary.com" target="_blank"><strong>Aviary</strong></a>, free online photo editor. Plus <a href="http://developers.aviary.com" target="_blank">Aviary API</a> for developers<a href="http://www.degraeve.com/favicon/" target="_blank"><strong> </strong></a></li>
-	<li><a href="http://www.degraeve.com/favicon/" target="_blank"><strong>Favicon Generator</strong></a></li>
 </ul>
 &nbsp;
 <h3>CODE RESOURCES AND VERSION CONTROL</h3>
@@ -116,7 +89,7 @@ A unified user interface system across all popular mobile device     platforms, 
 	<li>★ <a href="http://phonegap.com" target="_blank"><strong>PhoneGap</strong></a> : Embed your code and access core functions on Android, iPhone and Blackberry using JavaScript. <a href="https://github.com/phonegap/phonegap" target="_blank">Sources</a>.</li>
 	<li>★ <a href="http://www.sencha.com/products/touch/" target="_blank"><strong>Sencha Touch</strong></a> allows you to develop mobile web apps that look and feel native on iPhone, Android, and BlackBerry touch devices</li>
 	<li><a href="http://jqtouch.com" target="_blank"><strong>JQtouch</strong></a>, a jQuery plugin for mobile web development on the iPhone, Android, iPod Touch, and other forward-thinking devices. <a href="http://github.com/senchalabs/jQTouch" target="_blank">Sources</a>.</li>
-	<li><a href="http://www.dhtmlx.com/touch/" target="_blank"><strong>DHTMLX Touch</strong></a> is an HTML5-based JavaScript library for building mobile  web   applications.  			It’s not just a set of UI widgets, but a complete    framework that allows you to create  			eye-catching, cross-platform    web applications for mobile and touchscreen devices</li>
+	<li><a href="http://www.dhtmlx.com/touch/" target="_blank"><strong>DHTMLX Touch</strong></a> is an HTML5-based JavaScript library for building mobile  web   applications. It’s not just a set of UI widgets, but a complete    framework that allows you to create eye-catching, cross-platform    web applications for mobile and touchscreen devices</li>
 </ul>
 &nbsp;
 <h3>JQUERY PLUGINS</h3>
@@ -233,20 +206,6 @@ Backbone supplies structure to JavaScript-heavy applications by    providing mod
 	<li>★ <a href="http://getfirebug.com/whatisfirebug" target="_blank"><strong>Firebug</strong></a> integrates with <strong><a href="http://www.mozilla.com/fr/firefox/" target="_blank">Firefox</a></strong> to put a wealth of web development tools  at your fingertips while you  browse. You can edit, debug, and monitor  CSS, HTML, and JavaScript live  in any web page.</li>
 </ul>
 &nbsp;
-<h3>CSS3 and FONTS</h3>
-<img class="alignnone size-full wp-image-6167" title="patternTap" src="http://www.b2bweb.fr/wp-content/uploads/patternTap.png" alt="" width="600" height="238" />
-<ul>
-	<li>★ <a href="http://www.css3maker.com" target="_blank"><strong>CSS3 Maker</strong></a> and generator</li>
-	<li>Create amazing WebKit <a href="http://www.sencha.com/products/animator/" target="_blank"><strong>CSS3 animations</strong></a> with ease.  Sencha Animator is a   desktop app to create CSS3   animations for WebKit browsers and   touchscreen mobile devices. Create   rich experiences for today’s most   popular devices.</li>
-	<li><a href="http://csswarp.eleqtriq.com/" target="_blank"><strong>CSSwarp</strong></a> - CSS Text to Path Generator</li>
-	<li><a href="http://www.colorzilla.com/gradient-editor/" target="_blank"><strong>Gradient Editor</strong></a>, a powerful Photoshop-like CSS gradient editor from ColorZilla</li>
-	<li>★ <a href="http://www.google.com/webfonts" target="_blank"><strong>Google Web Fonts</strong></a> lets you browse all the fonts available via the Google Web Fonts API (open source license)</li>
-	<li><a href="http://www.fontsquirrel.com/fontface/generator" target="_blank"><strong>@font-face Kit Generator</strong></a>, convert fonts for the Web</li>
-	<li><a href="http://www.typetester.org" target="_blank"><strong>Typetester</strong></a>, compare fonts for the screen</li>
-	<li><a href="http://mediaqueri.es" target="_blank"><strong>Media Queries</strong></a>. a collection of responsive web designs</li>
-	<li><a href="http://patterntap.com" target="_blank"><strong>Pattern TAP</strong></a>, Users Interface (UI) components</li>
-</ul>
-&nbsp;
 <h3>WEBSITE (FULL) TEMPLATES</h3>
 <img class="alignnone size-full wp-image-6168" title="boilerplate" src="http://www.b2bweb.fr/wp-content/uploads/boilerplate1.png" alt="" width="600" height="238" />
 <ul>
@@ -260,3 +219,6 @@ After more than three years in iterative development, you get the  best   of the
 	<li>★ Building <a href="http://addyosmani.com/blog/building-spas-jquerys-best-friends/" target="_blank"><strong>Single Page Applications</strong></a> With jQuery’s Best Friends (Backbone, Underscore, ...)</li>
 	<li> <a href="http://code.google.com/p/gtv-resources/" target="_blank"><strong>Google TV Optimized Templates</strong></a>,  to make website  optimization for TV easier, we are providing templates  -  2 in HTML5 and  2 in Flash - that developers can download and modify   with their own  content and style. The HTML5 version of these  templates  are utilizing  the <a href="http://code.google.com/p/gtv-ui-lib" target="_blank">Google TV UI library</a>, jQuery based and Closure based. The UI library can be used independent of the templates.</li>
 </ul>
+
+
+[<small>Edit : This post was originaly posted here : http://www.b2bweb.fr/molokoloco/best-must-know-ressources-for-building-the-new-web-%E2%98%85/ </small>]
