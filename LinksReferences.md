@@ -165,6 +165,7 @@ A unified user interface system across all popular mobile device     platforms, 
 	<li>★ <a href="https://github.com/webmademovies/popcorn-js" target="_blank"><strong>Popcorn.js</strong></a> is an event system for HTML5 Video, with strong syntactic   sugar for chaining &lt; video &gt; methods and adding events to the   timeline. (From Mozilla)</li>
 	<li><a href="http://dev.mennerich.name/showroom/html5_video/" target="_blank"><strong>LeanBack Player</strong></a> HTML5 Video Player with Subtitle-Support (From Google)</li>
 	<li>A single URL for your video. <a href="http://m.vid.ly/user/" target="_blank"><strong>Vid.ly</strong></a> keep up to date with the thousands of smart phones, features phones, and tablets on the market and which type of video they support. When a mobile device visits your vid.ly url we deliver up the correct video format</li>
+        <li>★ <a href="http://mooplay.challet.eu" target="_blank"><strong>Mooplay</strong></a> : Mootools written plugin providing tools to set up a customizable HTML5 video player. support for Subtitles. Built by a ParisJS member.
 </ul>
 &nbsp;
 <h3>JAVASCRIPT AUDIO PROCESSING AND VISUALISATION</h3>
