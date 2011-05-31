@@ -189,6 +189,8 @@ The aim of the project is to create a lightweight 3D engine with a very low leve
 <ul>
 	<li>★ Minimal templating with {{<a href="http://mustache.github.com/" target="_blank"><strong>mustaches</strong></a>}} in JavaScript</li>
 	<li><a href="http://jsonselect.org" target="_blank"><strong>json:select()</strong></a>, CSS-like selectors for JSON</li>
+	<li>★ <a href="http://jslint.org" target="_blank"><strong>JSLint</strong></a> is a code analyzer created by Douglas Crockford giving very good Hints on good practices for JavaScript Development. It is meant to hurt you to make you move ;-)</li>
+	<li><a href="http://jshint.org" target="_blank"><strong>JSHint</strong></a> is a fork of JSLint meant to be less strict on conventions (and less insulting...)</li>
 	<li><a href="http://headjs.com/" target="_blank"><strong>HeadJS</strong></a>, Asynchronus JavaScript loading. The only script in your &lt;HEAD&gt;</li>
 	<li><a href="http://code.google.com/p/jsdoc-toolkit/" target="_blank"><strong>JsDoc Toolkit</strong></a> is an application, written in JavaScript, for    automatically   generating template-formatted, multi-page HTML (or XML,    JSON, or any   other text-based) documentation from commented JavaScript    source   code.</li>
 	<li><a href="https://github.com/filamentgroup/Responsive-Images" target="_blank"><strong>Responsive image</strong></a>, an Experiment with Mobile-First Images that Scale Responsively &amp; Responsibly</li>
