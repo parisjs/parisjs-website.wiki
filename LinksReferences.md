@@ -20,10 +20,11 @@ Your welcome to add your best links too.
 	<li>WebDev and jQuery wiki <a href="http://code.google.com/p/molokoloco-coding-project/" target="_blank"><strong>codes snippets</strong></a>, compiled by myself ;)</li>
 </ul>
 &nbsp;
-<h3>SERVER SIDE SOFTWARES</h3>
+<h3>SERVER SIDE & JavaScript</h3>
 <img class="alignnone size-full wp-image-6152" title="nodeJs" src="http://www.b2bweb.fr/wp-content/uploads/nodeJs.png" alt="" width="600" height="238" />
 <ul>
 	<li>★ <a href="http://nodejs.org" target="_blank"><strong>Node.js</strong></a> is a server-side JavaScript environment that uses an   asynchronous event-driven model. This allows Node.js to get excellent   performance based on the architectures of many Internet applications. <a href="https://github.com/joyent/node/" target="_blank">Sources</a> and <a href="http://jsapp.us" target="_blank">live demo</a>.</li>
+	<li>★ <a href="http://commonjs.org" target="_blank"><strong>CommonJS</strong></a> is a set of specifications and proposals for defining cross-platform APIs on server-side JavaScript environments (NodeJS support CommonJS module specification). <a href="https://wiki.commonjs.org/" target="_blank">Wiki</a> and <a href="http://groups.google.com/group/commonjs" target="_blank">discussions group</a>.</li>
 	<li><a href="http://www.phantomjs.org" target="_blank"><strong>PhantomJS</strong></a> is a server-side headless WebKit with JavaScript API.             It has fast and native support for various web standards :              DOM handling, CSS selector, JSON, Canvas, and SVG</li>
 </ul>
 &nbsp;
