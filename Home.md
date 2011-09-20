@@ -27,4 +27,4 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 
 #### After
 
-* Add slides and speaker to the website
+* Add slides and speakers to the website
