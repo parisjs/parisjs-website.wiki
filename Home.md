@@ -21,7 +21,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Check number of seats (50 min)
 * Can you provide beer and pizza?
 * Ask parisjs@googlegroups.com
-* Ready? Read the *How To: Create a new event*?
+* Ready? Read the *How To: Create a new event*
 
 ### Create a new event
 
