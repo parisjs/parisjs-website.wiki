@@ -12,7 +12,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Vimeo ?
 * Lanyrd ?
 * Google analytics ?
-* Private questions : webmaster@parisjs.org [François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre)
+* Private questions : webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
 
 ## How To ?
 
