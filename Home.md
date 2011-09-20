@@ -16,6 +16,12 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 
 ## How To ?
 
+### Host a new event
+
+* Check number of seats (50 min)
+* Can you provide beer and pizza?
+* Ask parisjs@googlegroups.com
+
 ### Create a new event
 
 #### Before
