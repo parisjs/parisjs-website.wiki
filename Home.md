@@ -21,12 +21,13 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Check number of seats (50 min)
 * Can you provide beer and pizza?
 * Ask parisjs@googlegroups.com
+* Ready? Read the *How To: Create a new event*?
 
 ### Create a new event
 
 #### Before
 
-* Check number of seats
+* Check *How To: Host a new event*
 * Check date and hour
 * Ask [Erwan](https://github.com/erwan) to add the new event in eventbrite with: address, number of seats, email of the host
 * Create a new pad with [framapad](http://framapad.org/) like http://framapad.org/5Ub49DnxKO for the schedule
