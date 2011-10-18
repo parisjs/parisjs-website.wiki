@@ -35,4 +35,4 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 #### After
 
 * Add slides and speakers to the website
-* Upload vidéos and add link on the website
+* Upload videos and add link on the website
