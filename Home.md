@@ -9,7 +9,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
 * Hosting ParisJS.org : [Clément](https://github.com/challet)
 * DNS & Domain: [Paul](https://github.com/peutetre)
-* Vimeo [Alex](https://github.com/bobylito) (dailymotion)
+* Vimeo : [Alex](https://github.com/bobylito) (dailymotion)
 * Lanyrd ?
 * Google analytics ?
 * Private questions : webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
@@ -35,3 +35,4 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 #### After
 
 * Add slides and speakers to the website
+* Upload vidéos and add link on the website
