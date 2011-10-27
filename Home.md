@@ -69,5 +69,5 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
   * **Viewers can not hear questions in the room**
     * Solution 1 : have the speaker repeat each question before answering
     * Solution 2 : have a microphone for questions in the room
-  * **Viewers do not know if the image is frozen or if nothing's happening
+  * **Viewers do not know if the image is frozen or if nothing's happening**
     * Have an animation on screen when nothing is happening
