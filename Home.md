@@ -12,7 +12,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Vimeo ?
 * Dailymotion: [Alex](https://github.com/bobylito) 
 * Lanyrd ?
-* Google analytics [Alex](https://github.com/bobylito) [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
+* Google analytics [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
 * Private questions: webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
 
 ## How To ?
