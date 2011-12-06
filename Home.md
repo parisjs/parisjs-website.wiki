@@ -19,10 +19,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 
 ### Host a new event
 
-* Check number of seats (50 min)
-* Can you provide beer and pizza?
-* Ask parisjs@googlegroups.com
-* Ready? Read the *How To: Create a new event*
+Everything is here :[Be a ParisJS Host](Be a ParisJS Host)
 
 ### Create a new event
 
