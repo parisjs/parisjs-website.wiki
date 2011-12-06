@@ -19,7 +19,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 
 ### Host a new event
 
-Everything is here : [Be a ParisJS Host](Be-a-ParisJS-Host)
+Everything is here : [[Be a ParisJS Host]]
 
 ### Create a new event
 
