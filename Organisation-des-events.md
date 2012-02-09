@@ -1,6 +1,6 @@
 Ci-dessous un copié-collé d'un [compte-rendu sur la mailing-list](https://groups.google.com/d/msg/parisjs/6yQ9zhWs3uo/t5wtA1SeAHMJ) (pour y avoir accès plus facilement :))
 
-Attention, n'oubliez pas de voir la mise à jour ne bas.
+Attention, n'oubliez pas de voir la mise à jour en bas.
 
 > Bonsoir à tous,
 > voici le compte rendu de ce que nous vous proposons suite à la réunion de ce soir :  
