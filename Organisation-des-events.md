@@ -7,22 +7,22 @@ Attention, n'oubliez pas de voir la mise à jour en bas.
 > 
 > 1 - déroulé d'un meetup
 > 
-> accueil													19h00 => 19h30
-> présentation ParisJS										19h30 => 19h35
-> présentation sponsor										19h35 => 19h40
-> talks					3 * (25 min + 5min battement)		19h40 => 21h10
-> lightning					4 * 5 min						21h10 => 21h30
-> annonces évènements	10 min							21h30 => 21h40
-> pizza, wtf you want										21h30 => fin
+> * accueil : 19h00 => 19h30
+> * présentation ParisJS : 19h30 => 19h35
+> * présentation sponsor : 19h35 => 19h40
+> * talks : 3 * (25 min + 5min battement) 19h40 => 21h10
+> * lightning : 4 * 5 min 21h10 => 21h30
+> * annonces évènements	10 min : 21h30 => 21h40
+> * pizza, wtf you want : 21h30 => fin
 > 
 > Les lightning durent 5minutes sans questions. Les slides des lightning talks doivent être fournies au début du meetup pour pouvoir les enchainer sur un seul ordinateur.
 > 
 > 2 - déroulé de l'organisation d'un meetup
 > 
-> semaine -3		confirmation du lieu
-> semaine -2		création de la liste d'inscriptions spectateurs
-> semaine -1		sélection des talks, voir paragraphe correspondant
-> Jour J			meetup
+> * semaine -3 : confirmation du lieu
+> * semaine -2 : création de la liste d'inscriptions spectateurs
+> * semaine -1 : sélection des talks, voir paragraphe correspondant
+> * Jour J : meetup
 > 
 > 3 - selection des talks
 > 
