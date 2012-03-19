@@ -5,7 +5,7 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 ## Communication/Responsabilities
 
 * Mailing-list, Twitter: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto)
-* EventBrite: [Erwan](https://github.com/erwan)
+* EventBrite: [Erwan](https://github.com/erwan), [Paul](https://github.com/peutetre)
 * GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
 * Hosting ParisJS.org: [Clément](https://github.com/challet)
 * DNS & Domain: [Paul](https://github.com/peutetre)
