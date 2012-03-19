@@ -27,7 +27,7 @@ Everything is here : [[Be a ParisJS Host]]
 
 * Check *How To: Host a new event*
 * Check date and hour
-* Ask [Erwan](https://github.com/erwan) to add the new event in eventbrite with: address, number of seats, email of the host
+* Ask [Erwan](https://github.com/erwan) or [Paul](https://github.com/peutetre) to add the new event in eventbrite with: address, number of seats, email of the host
 * Create a new pad with [framapad](http://framapad.org/) like http://framapad.org/5Ub49DnxKO for the schedule
 
 #### After
