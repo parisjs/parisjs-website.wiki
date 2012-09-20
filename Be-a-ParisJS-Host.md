@@ -31,7 +31,7 @@ En général, les entreprises accueillant l'événement assure :
 * les locaux avec au moins 50 places assises
 * le ravitaillement (boissons et pizzas)
 
-# Quel avantages à accueillir ou sponsoriser parisJS ?
+# Quels sont les avantages à accueillir ou sponsoriser parisJS ?
 
 * 5 min. chrono pour se présenter en début de meetup (moins s'il y a
 plusieurs sponsors)
