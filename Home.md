@@ -1,7 +1,5 @@
 # Paris.js wiki!
 
-The community has gathered some good resources for [[you|LinksReferences]] :D
-
 ## Communication/Responsabilities
 
 * Mailing-list: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto)
