@@ -15,7 +15,13 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Vimeo ?
 * Lanyrd ?
 * Google analytics [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
-* Private questions: webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
+
+## Emails
+
+Private questions: webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
+
+Other mail address:
+* formationcantine@parisjs.org - the address to contact organizers of training @ la cantine ([François](https://github.com/francois2metz), [Emmanuel](https://github.com/egaillot), [Jonathan](https://github.com/jonathanperret), [Raphaël](https://github.com/raphaelpierquin).
 
 ## How To ?
 
