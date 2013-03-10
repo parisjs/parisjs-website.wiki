@@ -8,10 +8,11 @@ The community has gathered some good resources for [[you|LinksReferences]] :D
 * Twitter: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto), [François](https://github.com/francois2metz)
 * EventBrite: [Erwan](https://github.com/erwan), [Paul](https://github.com/peutetre)
 * GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
-* Hosting ParisJS.org: [Clément](https://github.com/challet)
+* Hosting Parisjs.org: [Clément](https://github.com/challet)
 * DNS & Domain: [Paul](https://github.com/peutetre)
+* Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/): [François](https://github.com/francois2metz)
+* Dailymotion: [Alex](https://github.com/bobylito)
 * Vimeo ?
-* Dailymotion: [Alex](https://github.com/bobylito) 
 * Lanyrd ?
 * Google analytics [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
 * Private questions: webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
