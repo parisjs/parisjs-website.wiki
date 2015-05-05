@@ -9,8 +9,8 @@ Voici le programme typique d'un événement :
 * 19h00 => 19h30 - Accueil
 * 19h30 => 19h35 - Présentation de Paris.js
 * 19h35 => 19h40 - Présentation du sponsor
-* 19h40 => 21h10 - Talks 3 * (25 min + 5 min de battement)
-* 21h10 => 21h30 - Lightning talks 4 * 5 min
+* 19h40 => 21h10 - Talks n * (25 min + 5 min de battement)
+* 21h10 => 21h30 - Lightning talks m * 5 min
 * 21h30 => 21h40 - Annonces évènements
 * 21h30 => fin - pizza, wtf you want
 
