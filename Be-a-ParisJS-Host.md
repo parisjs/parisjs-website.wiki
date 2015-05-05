@@ -37,4 +37,6 @@ En général, les entreprises accueillant l'événement assurent :
 * Nom affiché sur le site parisjs.org
 * mention sur Twitter lors des annonces
 
-Si tout est ok, alors venez proposer vos locaux sur la mailing-list : parisjs@googlegroups.com
+Si tout est ok, alors venez proposer vos locaux sur le formulaire dédié : http://parisjstalks.nodejitsu.com/sponsoring
+
+Pour toute question, n'hésitez pas à la poser sur la mailing-list : parisjs@googlegroups.com
