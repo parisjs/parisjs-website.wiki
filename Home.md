@@ -9,16 +9,18 @@
 * Hosting Parisjs.org: [Clément](https://github.com/challet)
 * DNS & Domain: [Paul](https://github.com/peutetre)
 * Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/): [François](https://github.com/francois2metz)
-* Dailymotion: [Alex](https://github.com/bobylito)
-* Trello ?
+* Dailymotion: [Alex](https://github.com/bobylito), [Julien](https://twitter.com/molokoloco)
+* Trello: [Julien](https://twitter.com/molokoloco)
+* LinkedIn : [Khalid](https://twitter.com/Dj3bbZ)
 * Vimeo ?
 * Lanyrd ?
-* Google analytics [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
+* Google analytics: [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
+* Google Calendar: [Julien](https://twitter.com/molokoloco)
 
 ## Emails
 
 Private questions: webmaster@parisjs.org ([François](https://github.com/francois2metz) and [Paul](https://github.com/peutetre))
-
+{
 Other mail address:
 * formationcantine@parisjs.org - the address to contact organizers of training @ la cantine ([François](https://github.com/francois2metz), [Emmanuel](https://github.com/egaillot), [Jonathan](https://github.com/jonathanperret), [Raphaël](https://github.com/raphaelpierquin)).
 
