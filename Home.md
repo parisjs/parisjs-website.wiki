@@ -11,7 +11,7 @@
 * Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/): [François](https://github.com/francois2metz)
 * Dailymotion: [Alex](https://github.com/bobylito), [Julien](https://twitter.com/molokoloco)
 * Trello: [François](https://github.com/francois2metz) (admin), [Alex](https://github.com/bobylito),  [Julien](https://twitter.com/molokoloco)
-* LinkedIn : [Khalid](https://twitter.com/Dj3bbZ)
+* LinkedIn : [Khalid](https://twitter.com/Dj3bbZ), [François](https://github.com/francois2metz), [Clément](https://github.com/challet)
 * Vimeo ?
 * Lanyrd ?
 * Google analytics: [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
