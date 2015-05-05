@@ -3,13 +3,14 @@
 ## Communication/Responsabilities
 
 * Mailing-list: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto)
-* Twitter: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto), [François](https://github.com/francois2metz)
-* EventBrite: [Erwan](https://github.com/erwan), [Paul](https://github.com/peutetre)
-* GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
+* Twitter: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto), [François](https://github.com/francois2metz), [Khalid](https://twitter.com/Dj3bbZ), [Julien](https://twitter.com/molokoloco)
+* Meetup: [Khalid](https://twitter.com/Dj3bbZ), [Adrien](https://twitter.com/risseraka/), [Julien](https://twitter.com/molokoloco), [Pierrick](https://twitter.com/le_mulot/)
+* GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre), [Khalid](https://twitter.com/Dj3bbZ)
 * Hosting Parisjs.org: [Clément](https://github.com/challet)
 * DNS & Domain: [Paul](https://github.com/peutetre)
 * Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/): [François](https://github.com/francois2metz)
 * Dailymotion: [Alex](https://github.com/bobylito)
+* Trello ?
 * Vimeo ?
 * Lanyrd ?
 * Google analytics [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
