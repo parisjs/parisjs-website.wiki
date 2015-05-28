@@ -33,7 +33,7 @@ In general, the host organization offers:
 
 # What are the benefits for sponsors of a Paris.js meetup?
 
-* 5 minutes chrono to present themselves at the start of the meetup en début de meetup (shared in case of multiple sponsors)
+* 5 minutes chrono to present themselves at the start of the meetup at the beginning of the meetup (shared in case of multiple sponsors)
 * Sponsor name displayed on parisjs.org website
 * Sponsor mentioned on Twitter in announces for the meetup
 
