@@ -1,6 +1,6 @@
 First and foremost, thank you for supporting Paris.js.
 
-The information below ([extracted from Paris.js mailing-list](https://groups.google.com/d/msg/parisjs/6yQ9zhWs3uo/t5wtA1SeAHMJ)) will help you to understand better what Paris.js is concretely.
+The information below ([extracted and translated from Paris.js mailing-list](https://groups.google.com/d/msg/parisjs/6yQ9zhWs3uo/t5wtA1SeAHMJ)) will help you to understand better what Paris.js is concretely.
 
 # What does a Paris.js meetup look like?
 
