@@ -37,6 +37,6 @@ In general, the host organization offers:
 * Sponsor name displayed on parisjs.org website
 * Sponsor mentioned on Twitter in announces for the meetup
 
-If it's all right, then propose to host a meetup through this form: http://parisjstalks.nodejitsu.com/en/sponsoring
+If it's all right, then propose to host a meetup through this form: http://parisjstalks.nodejitsu.com/sponsoring
 
 Also, feel free to ask any question on the mailing-list: parisjs@googlegroups.com
