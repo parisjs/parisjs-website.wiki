@@ -1,21 +1,19 @@
 # Paris.js wiki!
 
-## Communication/Responsabilities
+## ToolBox : Communication and Responsabilities 
 
-* Mailing-list: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto)
-* Twitter: [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto), [François](https://github.com/francois2metz), [Khalid](https://twitter.com/Dj3bbZ), [Julien](https://twitter.com/molokoloco)
-* Meetup: [Khalid](https://twitter.com/Dj3bbZ), [Adrien](https://twitter.com/risseraka/), [Julien](https://twitter.com/molokoloco), [Pierrick](https://twitter.com/le_mulot/)
-* GitHub: [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre), [Khalid](https://twitter.com/Dj3bbZ)
-* Hosting Parisjs.org: github pages
-* DNS & Domain: [Paul](https://github.com/peutetre)
-* Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/): [François](https://github.com/francois2metz)
-* Dailymotion: [Alex](https://github.com/bobylito), [Julien](https://twitter.com/molokoloco)
-* Trello: [François](https://github.com/francois2metz) (admin), [Alex](https://github.com/bobylito),  [Julien](https://twitter.com/molokoloco)
-* LinkedIn : [Khalid](https://twitter.com/Dj3bbZ), [François](https://github.com/francois2metz), [Clément](https://github.com/challet)
-* Vimeo ?
-* Lanyrd ?
-* Google analytics: [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
-* Google Calendar: [Julien](https://twitter.com/molokoloco)
+* [Mailing-list](https://groups.google.com/forum/#!forum/parisjs) : [Romain](https://github.com/romainhuet), [Thomas](https://github.com/tbassetto)
+* [Twitter](https://twitter.com/parisjs) : [Khalid](https://twitter.com/Dj3bbZ), [Julien](https://twitter.com/molokoloco), [Pierrick](https://twitter.com/le_mulot/)
+* [Meetup](http://www.meetup.com/Paris-js/) : [Khalid](https://twitter.com/Dj3bbZ), [Adrien](https://twitter.com/risseraka/), [Julien](https://twitter.com/molokoloco), [Pierrick](https://twitter.com/le_mulot/)
+* [GitHub](https://github.com/parisjs/) : [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre), [Khalid](https://twitter.com/Dj3bbZ)
+* Hosting Parisjs.org : github pages
+* DNS & Domain : [Paul](https://github.com/peutetre)
+* Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/) : [François](https://github.com/francois2metz)
+* [Dailymotion](http://www.dailymotion.com/ParisJS) : [Alex](https://github.com/bobylito), [Julien](https://twitter.com/molokoloco), [Tarik](tarik@bensakhria.com)
+* [Trello] (https://trello.com/parisjs) : [François](https://github.com/francois2metz) (admin), [Alex](https://github.com/bobylito),  [Julien](https://twitter.com/molokoloco)
+* [LinkedIn](https://www.linkedin.com/groups/3852602) : [Khalid](https://twitter.com/Dj3bbZ), [François](https://github.com/francois2metz), [Clément](https://github.com/challet)
+* Google analytics : [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre)
+* [Google Calendar] (https://calendar.google.com/calendar/embed?src=bGllb252aG8wMzVtMTVudXB1a3I1czgyMWdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) : [Julien](https://twitter.com/molokoloco)
 
 ## Emails
 
