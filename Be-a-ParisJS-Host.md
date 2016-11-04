@@ -2,6 +2,14 @@ First and foremost, thank you for supporting Paris.js.
 
 The information below ([extracted and translated from Paris.js mailing-list](https://groups.google.com/d/msg/parisjs/6yQ9zhWs3uo/t5wtA1SeAHMJ)) will help you to understand better what Paris.js is concretely.
 
+# Who are we?
+
+Cools people loving JS in the Paris Area <3
+
+As of November 4th of 2016 we are: **3265 on Meetup**, 2379 on Twitter, 539 on the mailing-list
+
+Co-Organizers and tools ? The [Who's who Wiki](https://github.com/parisjs/parisjs-website/wiki)
+
 # What does a Paris.js meetup look like?
 
 This is the program of a typical meetup:
