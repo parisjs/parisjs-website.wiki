@@ -7,7 +7,7 @@
 * **[Meetup](http://www.meetup.com/Paris-js/)** : [Khalid](https://twitter.com/Dj3bbZ), [Adrien](https://twitter.com/risseraka/), [Julien](https://twitter.com/molokoloco), [Pierrick](https://twitter.com/le_mulot/)
 * **[GitHub](https://github.com/parisjs/)** : [François](https://github.com/francois2metz), [Erwan](https://github.com/erwan), [Alex](https://github.com/bobylito), [Clément](https://github.com/challet), [Paul](https://github.com/peutetre), [Khalid](https://twitter.com/Dj3bbZ)
 * Hosting Parisjs.org : github pages
-* DNS & Domain : [Paul](https://github.com/peutetre)
+* DNS & Domain : [Pierrick](https://github.com/le_mulot), [Julien](https://twitter.com/molokoloco)
 * Talk submits on dotcloud (http://parisjstalks-francois2metz.dotcloud.com/) : [François](https://github.com/francois2metz)
 * **[Dailymotion](http://www.dailymotion.com/ParisJS)** : [Alex](https://github.com/bobylito), [Julien](https://twitter.com/molokoloco), [Tarik](tarik@bensakhria.com)
 * **[Trello] (https://trello.com/parisjs)** : [François](https://github.com/francois2metz) (admin), [Alex](https://github.com/bobylito),  [Julien](https://twitter.com/molokoloco)
