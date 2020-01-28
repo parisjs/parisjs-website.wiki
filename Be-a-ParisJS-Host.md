@@ -17,7 +17,7 @@ This is the program of a typical meetup:
 * 19h00 => 19h30 - Arrival
 * 19h30 => 19h35 - Presentation of Paris.js
 * 19h35 => 19h40 - Presentation of the sponsor
-* 19h40 => 21h10 - Long Talks, 30 minutes each (25min + 5min interval)
+* 19h40 => 21h10 - Long Talks, 25 minutes each (20min + 5min questions)
 * 21h10 => 21h30 - Lightning talks, 5 minutes each
 * 21h30 => 21h40 - Announcements of Events
 * 21h30 => end - Buffet and free discussions with participants
@@ -45,5 +45,5 @@ In general, the host organization offers:
 * Sponsor name displayed on parisjs.org website
 * Sponsor mentioned on Twitter in announces for the meetup
 
-If it's all right, then propose to host a meetup through this form: https://parisjs-talks.herokuapp.com/sponsoring
+If it's all right, then propose to host a meetup through this form: https://parisjs.org/partenaires
 Also, feel free to ask any question on the mailing-list: parisjs@googlegroups.com
