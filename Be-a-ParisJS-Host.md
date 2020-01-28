@@ -17,7 +17,7 @@ This is the program of a typical meetup:
 * 19h00 => 19h30 - Arrival
 * 19h30 => 19h35 - Presentation of Paris.js
 * 19h35 => 19h40 - Presentation of the sponsor
-* 19h40 => 21h10 - Long Talks, 25 minutes each (20min + 5min questions)
+* 19h40 => 21h10 - Long Talks, 30 minutes each (20min + 5min questions + 5min interval)
 * 21h10 => 21h30 - Lightning talks, 5 minutes each
 * 21h30 => 21h40 - Announcements of Events
 * 21h30 => end - Buffet and free discussions with participants
